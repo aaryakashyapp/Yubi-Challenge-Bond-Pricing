@@ -1,0 +1,4 @@
+bond_id,bond_type,issue_date,maturity_date,settlement_date,notional,coupon_rate,frequency,day_count,business_day_conv,stub_type,end_of_month,yield_input,amortization_schedule
+FIXED_3Y_8PCT,FIXED,2026-01-15,2029-01-15,2026-01-15,100.0,0.08,2,30/360,UNADJUSTED,SHORT_FIRST,false,0.10,
+ZERO_2Y,ZERO,2026-01-15,2028-01-15,2026-01-15,100.0,0.0,2,ACT/365F,UNADJUSTED,SHORT_FIRST,false,0.05,
+AMORT_2Y,AMORTIZING,2026-01-15,2028-01-15,2026-01-15,100.0,0.06,2,30/360,FOLLOWING,SHORT_FIRST,false,0.055,0.25;0.25;0.25;0.25
