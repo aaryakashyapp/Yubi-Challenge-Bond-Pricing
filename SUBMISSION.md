@@ -2,7 +2,7 @@
 **Candidate Name:** Aarya Kashyap
 **Institution & Roll Identifier:** VIT Bhopal University | 23BAI11106
 **GitHub Repository Link:** https://github.com/aaryakashyapp/Yubi-Challenge-Bond-Pricing.git
-**Target Commit Hash:** [TBD]
+**Target Commit Hash:** `14b4013565e4173a0c8da0af25550d5809a81d28`
 
 ## 1. Problem Definition
 Fixed-income valuation requires deterministic calendars, stubs, day counts, curve bootstrapping, risk, demand elasticity, and batch pricing. Silent approximations in month-end rules, accrued interest, or extrapolation corrupt prices and hedges.
